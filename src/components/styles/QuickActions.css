@@ -1,0 +1,27 @@
+.quick-actions-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.quick-actions-btn {
+  background: #f3e8ff;
+  color: #772fd4;
+  border: none;
+  outline: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 1rem;
+  box-shadow: 0 6px 22px rgba(126,34,206,0.10);
+  transition: background 0.14s, color 0.14s, box-shadow 0.14s;
+  cursor: pointer;
+  padding: 0.95rem 2.2rem;
+}
+
+.quick-actions-btn.active,
+.quick-actions-btn:hover {
+  background: #fff;
+  color: #7e22ce;
+  border-bottom: 3px solid #833ae6;
+  font-weight: 700;
+  box-shadow: 0 8px 28px rgba(126, 34, 206, 0.13);
+}

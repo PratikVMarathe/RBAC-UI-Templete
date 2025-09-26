@@ -1,0 +1,135 @@
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 1.5rem 0;
+}
+
+/* Card style for purple theme, matching reference image */
+.dashboard-card {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 24px rgba(130, 48, 198, 0.09);
+  border: 1.5px solid #ece3fc;
+  padding: 2rem 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  transition: box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  box-shadow: 0 8px 32px rgba(130, 48, 198, 0.16);
+}
+
+.dashboard-card-title {
+  font-size: 1.07rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #7e22ce;
+}
+
+.dashboard-card-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #7e22ce;
+  margin-bottom: 0.45rem;
+}
+
+.dashboard-card-desc {
+  font-size: 1rem;
+  color: #865ecb;
+}
+
+/* Make icons match purple theme */
+.dashboard-card svg,
+.dashboard-card .h-10.w-10 {
+  height: 2.4rem;
+  width: 2.4rem;
+  color: #863ad8;
+  flex-shrink: 0;
+}
+
+/* Responsive breakpoints for grid */
+@media (max-width: 900px) {
+  .cards-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.3rem;
+  }
+}
+@media (max-width: 600px) {
+  .cards-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+
+/* Quick actions container */
+.ops-dashboard > .quick-actions-container {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 36px rgba(131, 56, 236, 0.12);
+  padding: 1.5rem 2rem;
+  max-width: 1400px;
+  margin: 2.5rem auto 0 auto;
+  transition: box-shadow 0.25s ease;
+  border: 1.5px solid #ece3fc;
+}
+
+/* Symbolic title styling */
+.ops-dashboard .quick-actions-container h3 {
+  color: #6d28d9;
+  font-weight: 800;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 2.5px solid #9333ea;
+  padding-bottom: 0.25rem;
+  max-width: fit-content;
+  user-select: none;
+  cursor: default;
+}
+
+.ops-dashboard .quick-actions-container ul {
+  list-style-type: none;
+  margin-left: 0;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Individual action item */
+.ops-dashboard .quick-actions-container ul li {
+  padding: 0.5rem 1.2rem;
+  background: #ede9fe;
+  border-radius: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b21a8;
+  white-space: nowrap;
+  box-shadow: 0 3px 12px rgba(126, 34, 206, 0.14);
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+  user-select: none;
+}
+
+.ops-dashboard .quick-actions-container ul li:hover {
+  background-color: #7c3aed;
+  color: #f8ecff;
+  box-shadow: 0 8px 32px rgba(131, 56, 236, 0.24);
+}
+
+@media (max-width: 600px) {
+  .ops-dashboard .quick-actions-container ul {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .ops-dashboard .quick-actions-container ul li {
+    width: 100%;
+    text-align: center;
+  }
+}

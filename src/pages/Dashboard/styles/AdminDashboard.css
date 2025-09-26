@@ -1,0 +1,104 @@
+.admin-dashboard {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Cards grid with responsive three cards per row */
+.admin-dashboard .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .admin-dashboard .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-dashboard .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Quick Actions container */
+.quick-actions-container {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px rgba(131, 56, 236, 0.09);
+  padding: 2rem 2.5rem;
+  margin-top: 2rem;
+  max-width: 1400px;
+}
+
+/* QuickActions component styling is reused as before */
+/* Quick actions container */
+.admin-dashboard > .quick-actions-container {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 36px rgba(131, 56, 236, 0.12);
+  padding: 1.5rem 2rem;
+  max-width: 1400px;
+  margin: 2.5rem auto 0 auto;
+  transition: box-shadow 0.25s ease;
+  border: 1.5px solid #ece3fc;
+}
+
+/* Symbolic title styling */
+.admin-dashboard .quick-actions-container h3 {
+  color: #6d28d9;
+  font-weight: 800;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 2.5px solid #9333ea;
+  padding-bottom: 0.25rem;
+  max-width: fit-content;
+  user-select: none;
+  cursor: default;
+}
+
+.admin-dashboard .quick-actions-container button {
+  list-style-type: none;
+  margin-left: 0;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Individual action item */
+.admin-dashboard .quick-actions-container button {
+  padding: 0.5rem 1.2rem;
+  background: #ede9fe;
+  border-radius: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b21a8;
+  white-space: nowrap;
+  box-shadow: 0 3px 12px rgba(126, 34, 206, 0.14);
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+  user-select: none;
+}
+
+.admin-dashboard .quick-actions-container button:hover {
+  background-color: #7c3aed;
+  color: #f8ecff;
+  box-shadow: 0 8px 32px rgba(131, 56, 236, 0.24);
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard .quick-actions-container button {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .admin-dashboard .quick-actions-container button {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,136 @@
+.dashboard-navbar {
+  background: #fff; 
+  border-bottom: 1.5px solid #ece3fc;
+  width: 100vw;
+  box-shadow: 0 2px 8px 0 rgba(130, 48, 198, 0.04);
+}
+
+.navbar-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  min-height: 64px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.navbar-logo {
+  background: linear-gradient(135deg, #9333ea, #7e22ce);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.4rem;
+  border-radius: 10px;
+  padding: 0.42rem 0.95rem;
+  margin-right: 0.6rem;
+  letter-spacing: 1px;
+}
+
+.navbar-title {
+  color: #8224c5;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  line-height: 1.2;
+  margin-right: 0.6rem;
+}
+
+.navbar-welcome {
+  color: #b68be6;
+  font-size: 0.97rem;
+}
+
+.navbar-username {
+  font-weight: 600;
+  color: #572994;
+  font-size: 1.04rem;
+  margin-top: 1px;
+}
+
+.navbar-role {
+  background: #ede9fe;
+  color: #7e22ce;
+  padding: 7px 17px;
+  border-radius: 99px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.logout-btn {
+  background: linear-gradient(90deg, #7e22ce, #9333ea);
+  color: #fff;
+  padding: 0.62rem 1.32rem;
+  border-radius: 0.45rem;
+  font-weight: 600;
+  border: none;
+  margin-left: 0.7rem;
+  box-shadow: 0 4px 16px rgba(126,34,206,0.10);
+  transition: background 0.17s, box-shadow 0.18s, transform 0.15s;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(90deg, #9333ea, #7e22ce);
+  box-shadow: 0 8px 32px rgba(126,34,206,0.18);
+  transform: translateY(-1.5px) scale(1.035);
+}
+
+/* Body Main Content */
+.dashboard main {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem 3rem 2.5rem;
+  background: #f8f7fa;
+  border-radius: 1rem;
+  box-shadow: 0 6px 24px rgba(120, 41, 190, 0.05);
+  color: #4a4a4a;
+  min-height: 300px; /* optional: ensures some initial height */
+}
+
+/* Welcome message wrapper */
+.dashboard main > div.mb-8 {
+  margin-bottom: 2.5rem;
+}
+
+/* Welcome heading */
+.dashboard main h2.text-3xl {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #3c1361; /* dark purple for strong contrast */
+  margin-bottom: 0.25rem;
+}
+
+/* Welcome greeting */
+.dashboard main p.text-lg {
+  font-size: 1.125rem;
+  color: #6d549f; /* medium purple shade */
+  font-weight: 500;
+}
+
+/* Responsive text alignment on smaller screens */
+@media (max-width: 768px) {
+  .dashboard main {
+    padding: 2rem 1.5rem;
+  }
+  .dashboard main h2.text-3xl,
+  .dashboard main p.text-lg {
+    text-align: center;
+  }
+}
